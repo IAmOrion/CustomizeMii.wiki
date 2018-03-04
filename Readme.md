@@ -1,6 +1,3 @@
-#summary The Readme of CustomizeMii
-#labels Featured
-
 *CustomizeMii* is a custom channel creator for the Wii.<br>
 The .NET Framework 2.0 is required to run this application!<br>
 <br>
